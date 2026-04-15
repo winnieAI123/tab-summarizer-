@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Tab Summarizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="summary.css">
+</head>
+<body>
+  <!-- API 设置：固定右上角 -->
+  <button class="btn-settings" id="toggleSettings" title="API 设置">⚙</button>
+  <div class="settings-panel hidden" id="settingsPanel">
+    <label>DeepSeek API Key</label>
+    <input type="password" id="apiKeyInput" placeholder="sk-..." />
+    <button class="btn-save" id="saveKey">保存</button>
+  </div>
+
+  <div class="container">
+    <header class="header">
+      <h1 class="title">Tab Summarizer</h1>
+      <p class="subtitle">你打开的所有标签页，一目了然</p>
+      <div class="stats" id="stats"></div>
+    </header>
+
+    <div class="status-bar" id="statusBar">
+      <span class="status-dot"></span>
+      <span id="statusText">正在获取标签页信息...</span>
+    </div>
+
+    <div id="content" class="content"></div>
+  </div>
+
+  <script src="summary.js"></script>
+</body>
+</html>
